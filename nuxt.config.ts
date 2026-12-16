@@ -332,7 +332,7 @@ export default defineNuxtConfig({
   },
 
   fathom: {
-    siteId: 'WMNAGESK',
+    siteId: '', // Empty loads nothing. Set via NUXT_PUBLIC_FATHOM_SITE_ID env var
   },
 
   // Fonts: Auto-optimize with fallback metrics

@@ -226,5 +226,5 @@ Ensure `BETTER_AUTH_SECRET` (32+ chars) and `BETTER_AUTH_URL` are set in your pl
 Consider adding:
 
 - Error tracking (Sentry)
-- Analytics (Plausible, Fathom)
+- Analytics: Fathom is built in but off; set `NUXT_PUBLIC_FATHOM_SITE_ID` to your own site ID to turn it on
 - Uptime monitoring (Better Uptime, Pingdom)
